@@ -6,7 +6,7 @@
 
 ### 🛠 Languages and Tools
 
-[![My Skills](https://skillicons.dev/icons?i=go,rust,solidity,php,dotnet,cs,js,ts,react,docker,git,linux,postgres&theme=dark)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=go,rust,solidity,php,dotnet,cs,js,ts,nodejs,docker,git,linux,postgres&theme=dark)](https://skillicons.dev)
 
 ### 🔥 My Stats
 
