@@ -1,7 +1,7 @@
 - 🔭 Currently building Go CLIs and MCP servers that AI agents can drive unattended — about a dozen so far
 - 👯 Open to collaborate on developer tooling and agent harnesses
 - 🤔 Ask me about MCP, context economics, egress control, or security & forensics
-- 💬 Nine years across .NET, PHP, React, and security before this
+- 💬 Nine years across .NET, PHP, Node.js, JavaScript, and security before this
 - 📫 How to reach me: [roxl.net](https://roxl.net) · therawlex@gmail.com · [LinkedIn](https://linkedin.com/in/artschekoff)
 
 ### 🛠 Languages and Tools
